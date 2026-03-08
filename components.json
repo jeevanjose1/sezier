@@ -1,0 +1,16 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "new-york",
+  "baseColor": "slate",
+  "tailwind": {
+    "config": "tailwind.config.mjs",
+    "css": "app/globals.css",
+    "baseColor": "slate",
+    "cssPrefix": ""
+  },
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/lib/utils",
+    "ui": "@/components/ui"
+  }
+}
